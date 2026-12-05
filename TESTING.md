@@ -7,7 +7,7 @@ and conditions for each, without exposing runtime settings or device identities.
 
 The component catalog records the source snapshots. Launcher, FM1 Buddy, native
 Stream Deck and Outrigger are installed/image-verified. The owner reports basic
-pedal use and return through Launcher; Work Mac pairing and basic deck use are
+pedal use and return through Launcher; Work Mac pairing and grid display are
 reported. The newer UI is accepted. These do not imply all controls, messages,
 profiles, holds, loader/update paths or storage operations were individually tested.
 

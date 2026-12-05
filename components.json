@@ -93,13 +93,13 @@
       "qualified_code_sha": "21af12b1b69cb3a86f03a59eac435c01d39271d9",
       "license_spdx": "MIT",
       "license_scope": "Root source only; dependencies and assets retain separate terms",
-      "status": "Installed v0.1.7; Work Mac basic use reported; detailed actions/holds/profile/outage and Intel cases pending",
+      "status": "Installed v0.1.7; Work Mac pairing/grid display reported; detailed actions/holds/profile/outage and Intel cases pending",
       "publication": {
         "branch": "publication/freenove-platform",
         "intended_owner": "femmeXFMR",
         "intended_repository": "streamdeck-client",
         "github_url": null,
-        "head": "0873b4c16c8dce81b474266aebd6a98fe8fb132a",
+        "head": "260884a7537cd15726f63713e2c4c7f7401194fc",
         "state": "prepared_on_gitea_pending_push"
       }
     },

@@ -10,7 +10,7 @@ settings and app data. Do not use a generated factory image as an app update.
 Launcher selects installed applications from large cards. Library installs raw
 firmware images from SD; flash capacity determines which remain resident.
 Settings contains the accent/color and battery configuration. The moon control
-sleeps the display; a tap wakes Launcher. Main cards use the accent outline and
+puts the board into touch-wake deep sleep; a tap returns to Launcher. Main cards use the accent outline and
 fill while pressed. The smaller utility buttons retain their existing treatment.
 
 FM1 Buddy's managed build exposes Return to Launcher in Settings when a valid
@@ -59,6 +59,5 @@ USB role switch. Validate power routing and avoid back-powering the computer.
 
 Battery percentage is a voltage-derived estimate, shown with ~, not a fuel gauge.
 Enable Battery installed only when a suitable pack is actually attached. USB
-data presence and rising voltage are charging hints; powered OTG can charge
-without a USB data connection, and the board has no qualified charge-current
-measurement. Do not use the indicator as proof of cell presence or charge state.
+data presence and rising voltage are charging hints; powered OTG may supply external power without a USB data connection, and actual
+charging current is not measured. Do not use the indicator as proof of cell presence or charge state.

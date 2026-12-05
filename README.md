@@ -12,7 +12,7 @@ release. Each component keeps its upstream history and license.
 | --- | --- |
 | Launcher | Installed; display/touch/navigation/sleep and return exercised; owner accepts the larger configurable-color UI |
 | FM1 Buddy | Matched v0.1.44 plus managed return/update guard installed; basic USB-pedal use reported |
-| Native Stream Deck | v0.1.7 installed; work Mac pairing/basic use reported; second Mac and detailed scenarios incomplete |
+| Native Stream Deck | v0.1.7 installed; work Mac pairing/grid display reported; second Mac and detailed scenarios incomplete |
 | Outrigger | Freenove port and owned 4 MiB store installed; basic pedal use and touch return reported |
 | CYD MIDI Controller | All ten modes retained; build and 65 host test groups pass; not installed or hardware-tested |
 
