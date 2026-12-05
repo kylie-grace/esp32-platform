@@ -15,7 +15,10 @@ The CYD MIDI app is installed and independently ROM-image-verified, with 65 host
 framing/routing functions, subscription/buffer lifetime, checked return and NVS/
 BLE-store protections. SDK/display/USB stand-ins are used. Dynamic installation leaves 4.5 MiB free;
 all old app/store/boot bytes and unrelated NVS records match across staging.
-It has no physical screen/touch/return, USB/FM1 or BLE result yet. Its GUI is not a substitute for a MIDI test.
+Owner photo confirms its initial menu is visible. Touch/return, USB/FM1 and BLE
+results are still pending. The roomier menu revision has production draw/dispatch
+host checks for both boards and all153600 physical pixels; deployment/actual
+updated-screen acceptance remains pending. Its GUI is not a substitute for a MIDI test.
 
 ## Remaining useful qualification
 
