@@ -99,7 +99,7 @@
         "intended_owner": "femmeXFMR",
         "intended_repository": "streamdeck-client",
         "github_url": null,
-        "head": "260884a7537cd15726f63713e2c4c7f7401194fc",
+        "head": "14696a1cd768f0464e19bbe841b9e0dd9174053a",
         "state": "prepared_on_gitea_pending_push"
       }
     },
@@ -159,7 +159,7 @@
         "intended_owner": "femmeXFMR",
         "intended_repository": "cyd-midi-controller",
         "github_url": null,
-        "head": "39eec33608c22ec687f0f4af3f090b9a01958366",
+        "head": "0476735fb7f5693baa195a7e75cad3e8fac9eb1d",
         "state": "prepared_on_gitea_pending_push"
       }
     }
