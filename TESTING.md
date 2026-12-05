@@ -11,14 +11,15 @@ pedal use and return through Launcher; Work Mac pairing and grid display are
 reported. The newer UI is accepted. These do not imply all controls, messages,
 profiles, holds, loader/update paths or storage operations were individually tested.
 
-The CYD MIDI app is compiled, with 65 host groups covering geometry, real adapter
+The CYD MIDI app is installed and independently ROM-image-verified, with 65 host groups covering geometry, real adapter
 framing/routing functions, subscription/buffer lifetime, checked return and NVS/
-BLE-store protections. SDK/display/USB stand-ins are used. It has no physical
-screen, USB/FM1 or BLE result yet. Its GUI is not a substitute for a MIDI test.
+BLE-store protections. SDK/display/USB stand-ins are used. Dynamic installation leaves 4.5 MiB free;
+all old app/store/boot bytes and unrelated NVS records match across staging.
+It has no physical screen/touch/return, USB/FM1 or BLE result yet. Its GUI is not a substitute for a MIDI test.
 
 ## Remaining useful qualification
 
-- Install/boot CYD, verify display/touch geometry, all mode entry/exit and return.
+- Confirm the installed CYD first boot, display/touch geometry, all mode entry/exit and return.
 - Check recognized notes/CC, holds/releases, detach/reconnect and stop/return
   with the actual powered OTG/FM1 arrangement; qualify BLE separately.
 - Qualify both computers independently: official Elgato version, pairing,
