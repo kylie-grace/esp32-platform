@@ -17,12 +17,12 @@ BLE-store protections. SDK/display/USB stand-ins are used. Dynamic installation 
 all old app/store/boot bytes and unrelated NVS records match across staging.
 Owner photo confirms its initial menu is visible. Touch/return, USB/FM1 and BLE
 results are still pending. The roomier menu revision has production draw/dispatch
-host checks for both boards and all153600 physical pixels; deployment/actual
-updated-screen acceptance remains pending. Its GUI is not a substitute for a MIDI test.
+host checks for both boards and all153600 physical pixels; the updated launcher.2 image is installed/ROM-verified; actual updated-screen
+acceptance remains pending. Its GUI is not a substitute for a MIDI test.
 
 ## Remaining useful qualification
 
-- Confirm the installed CYD first boot, display/touch geometry, all mode entry/exit and return.
+- Confirm the roomier CYD menu, physical touch geometry, all mode entry/exit and USB return.
 - Check recognized notes/CC, holds/releases, detach/reconnect and stop/return
   with the actual powered OTG/FM1 arrangement; qualify BLE separately.
 - Qualify both computers independently: official Elgato version, pairing,
