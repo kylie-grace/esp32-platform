@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "recorded_date": "2026-12-06",
-  "publication_state": "Prepared source; GitHub creation/write access unavailable",
+  "publication_state": "Prepared source; GitHub publication pending",
   "components": [
     {
       "id": "launcher",
@@ -16,7 +16,7 @@
       "status": "Installed; owner accepts home, touch, sleep and return",
       "publication": {
         "branch": "publication/freenove-platform",
-        "intended_owner": "femmeXFMR",
+        "intended_owner": "kylie-grace",
         "intended_repository": "launcher",
         "github_url": null,
         "head": "3c081a2bc86e4982179972f47deac1fef89ee8a1",
@@ -40,7 +40,7 @@
       "status": "Installed launcher.2; owner reports basic FM1 operation",
       "publication": {
         "branch": "publication/freenove-platform",
-        "intended_owner": "femmeXFMR",
+        "intended_owner": "kylie-grace",
         "intended_repository": "fm1buddy",
         "github_url": null,
         "head": "1381c1c99cdb196035e835adf0d21a01f6c71c17",
@@ -64,7 +64,7 @@
       "status": "Host tests and Windows build; Mac use follows separate release branch",
       "publication": {
         "branch": "publication/freenove-platform",
-        "intended_owner": "femmeXFMR",
+        "intended_owner": "kylie-grace",
         "intended_repository": "deckbridge",
         "github_url": null,
         "head": "0b0156cc54eeb3ea98cc1c93847ff3aab5bfc3d8",
@@ -88,7 +88,7 @@
       "status": "Work Mac corrected R3 paired; R4 package/login and Intel qualification incomplete",
       "publication": {
         "branch": "publication/macos-mini-0.24.2",
-        "intended_owner": "femmeXFMR",
+        "intended_owner": "kylie-grace",
         "intended_repository": "deckbridge",
         "github_url": null,
         "head": "a0591c46c77ea4b0bed91c0d120fbe234acebce9",
@@ -112,7 +112,7 @@
       "status": "Installed v0.1.7; Work Mac pairing/grid display reported; detailed actions/holds/profile/outage and Intel cases pending",
       "publication": {
         "branch": "publication/freenove-platform",
-        "intended_owner": "femmeXFMR",
+        "intended_owner": "kylie-grace",
         "intended_repository": "streamdeck-client",
         "github_url": null,
         "head": "5c08decbc2f8059963a8aa7089e71b37fab82f87",
@@ -136,7 +136,7 @@
       "status": "Compiled into qualified native client at exact pin; dependency, not a selectable app",
       "publication": {
         "branch": "publication/freenove-platform",
-        "intended_owner": "femmeXFMR",
+        "intended_owner": "kylie-grace",
         "intended_repository": "arduino-websockets",
         "github_url": null,
         "head": "c4141115d59fd5d92e221ef52049c4cd73bcefd0",
@@ -160,7 +160,7 @@
       "status": "Installed with 4 MiB store; owner reports basic pedal use and touchscreen return",
       "publication": {
         "branch": "publication/freenove-platform",
-        "intended_owner": "femmeXFMR",
+        "intended_owner": "kylie-grace",
         "intended_repository": "outrigger",
         "github_url": null,
         "head": "0b5b328ec7a4bcf549d5f1a975460e6c6e1fd604",
@@ -184,7 +184,7 @@
       "status": "Roomier launcher.2 installed/image-verified and UI owner-accepted; automatic USB return and real MIDI pending",
       "publication": {
         "branch": "publication/freenove-platform",
-        "intended_owner": "femmeXFMR",
+        "intended_owner": "kylie-grace",
         "intended_repository": "cyd-midi-controller",
         "github_url": null,
         "head": "ff1a390dad77535c0ed202416735f20581820834",

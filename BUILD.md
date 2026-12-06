@@ -11,7 +11,7 @@ intended public branch; `development_branch` records an engineering ref that may
 not exist on GitHub. A null `github_url` means publication has not been verified.
 The destinations below are prepared names, not a claim they already exist:
 
-| Repository under femmeXFMR | Public branch | Build system |
+| Repository under kylie-grace | Public branch | Build system |
 | --- | --- | --- |
 | launcher | freenove | PlatformIO 6.2.0, pioarduino 55.03.39 |
 | fm1buddy | freenove | PlatformIO 6.2.0, pioarduino 55.03.312 |
@@ -26,9 +26,9 @@ Once the catalog verifies the matching GitHub URLs, clone the components you
 need as siblings. For example:
 
 ```sh
-git clone --branch freenove https://github.com/femmeXFMR/launcher.git launcher
-git clone --branch main https://github.com/femmeXFMR/streamdeck-client.git streamdeck-client
-git clone --branch freenove https://github.com/femmeXFMR/arduino-websockets.git arduino-websockets
+git clone --branch freenove https://github.com/kylie-grace/launcher.git launcher
+git clone --branch main https://github.com/kylie-grace/streamdeck-client.git streamdeck-client
+git clone --branch freenove https://github.com/kylie-grace/arduino-websockets.git arduino-websockets
 git -C arduino-websockets checkout --detach 17fcda87117fe65abb1b5b1315fed80ee125dfdb
 ```
 
