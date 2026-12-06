@@ -16,8 +16,8 @@ fill while pressed. The smaller utility buttons retain their existing treatment.
 FM1 Buddy's managed build exposes Return to Launcher in Settings when a valid
 Launcher is detected and work is idle. Outrigger has Return to Launcher in Setup.
 Native Stream Deck uses Menu → Launcher. CYD uses BACK from a mode, then Launcher in the upper-right menu header.
-The initial menu was visible in an owner photo; actual updated layout/touch,
-automatic USB return and real MIDI qualification remain incomplete.
+The initial menu was visible in an owner photo; owner accepts the updated layout; individual touch, automatic USB return and
+real MIDI qualification remain incomplete.
 
 ## Stream Deck and computers
 

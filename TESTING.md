@@ -7,7 +7,7 @@ and conditions for each, without exposing runtime settings or device identities.
 
 The component catalog records the source snapshots. Launcher, FM1 Buddy, native
 Stream Deck and Outrigger are installed/image-verified. The owner reports basic
-pedal use and return through Launcher; Work Mac pairing and grid display are
+FM1 use and return through Launcher; Work Mac pairing and grid display are
 reported. The newer UI is accepted. These do not imply all controls, messages,
 profiles, holds, loader/update paths or storage operations were individually tested.
 
@@ -15,10 +15,10 @@ The CYD MIDI app is installed and independently ROM-image-verified, with 65 host
 framing/routing functions, subscription/buffer lifetime, checked return and NVS/
 BLE-store protections. SDK/display/USB stand-ins are used. Dynamic installation leaves 4.5 MiB free;
 all old app/store/boot bytes and unrelated NVS records match across staging.
-Owner photo confirms its initial menu is visible. Touch/return, USB/FM1 and BLE
-results are still pending. The roomier menu revision has production draw/dispatch
-host checks for both boards and all153600 physical pixels; the updated launcher.2 image is installed/ROM-verified; actual updated-screen
-acceptance remains pending. Its GUI is not a substitute for a MIDI test.
+Owner photo confirms the initial menu; the owner also accepts the roomier .2
+menu. Visible Launcher return is reported, while automatic USB re-enumeration,
+individual musical controls and real USB/FM1/BLE remain incomplete. The roomier menu revision has production draw/dispatch
+host checks for both boards and all 153,600 physical pixels; the updated launcher.2 image is installed/ROM-verified; the owner accepts the updated screen. Its GUI is not a substitute for a MIDI test.
 
 ## Remaining useful qualification
 
@@ -38,6 +38,6 @@ acceptance remains pending. Its GUI is not a substitute for a MIDI test.
 - Reproduce builds on a clean external developer machine before claiming
   universally portable setup or offering a stable downloadable binary release.
 
-Do not test pedal firmware updates, filesystem formats or destructive recovery
+Do not test FM1 firmware updates, filesystem formats or destructive recovery
 merely because a normal app install was authorized. Keep explicit scope and
 verified rollback data for the actual operation being performed.

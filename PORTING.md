@@ -12,6 +12,27 @@ with different licenses into one application. Preserve upstream history,
 license files and third-party notices. Record the exact upstream baseline and
 your changes so fixes can be offered upstream independently of platform policy.
 
+## Working without the private environment
+
+The portable [build guide](BUILD.md) records public dependencies, exact pins,
+managed flags and Arduino header/staging commands. The original workstation's
+guarded wrappers are audit tools for that host, not prerequisites for a new
+port. Do not substitute a private Gitea URL into a public dependency recipe or
+remove an SDK/ownership check merely to get a build past preflight.
+
+Existing integration entry points, within each component repository, are:
+
+| Component | Board/integration source |
+| --- | --- |
+| Launcher | `boards/freenove-fnk0104s/platformio.ini`, shared `boards/ES3C28P/`, `include/DisplayDrivers_User_Setup.h` |
+| FM1 Buddy | Existing `cyd-s3-4` environment, `src/s3/`, `LAUNCHER_INTEGRATION.md` |
+| Native Stream Deck | `platformio.ini`, `scripts/check_dependencies.py` |
+| Outrigger | `firmware/boards.json`, `tools/boards.py`, `lib/board/`, `firmware/waveshare_169/` |
+| CYD MIDI | `freenove-build.json`, `board_port.h`/`.cpp`, `midi_host.cpp`, `persistent_safety.cpp` |
+
+Follow the catalog's `publication.public_branch` for the public integration.
+An engineering `development_branch` is provenance and may not be a public ref.
+
 ## Hardware profile
 
 The FNK0104B and FNK0104N are different displays. A matching screen size or an
@@ -247,6 +268,12 @@ Null GitHub URLs mean publication has not been verified, not an omitted upstream
 | qualified_code_sha/status | Actually qualified code and honest remaining limits |
 | license_spdx/license_scope | Source license and explicit asset/dependency boundary |
 | publication | Intended owner/repository, prepared ref, actual URL/state when verified |
+
+Within `publication`, `public_branch` names the exposed GitHub branch and
+`public_default_branch` identifies its landing page. DeckBridge's release-based
+integration is `freenove`; its earlier development variant is `mini-development`.
+A private `publication/*` preparation name is not the branch an outside user
+should assume they can clone.
 
 Use full commit hashes and SHA-256 values in release records. Unknown is
 preferable to a guessed version. Keep credentials, backups, pairing state,

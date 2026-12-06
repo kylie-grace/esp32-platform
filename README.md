@@ -11,10 +11,10 @@ release. Each component keeps its upstream history and license.
 | Firmware | Current qualification |
 | --- | --- |
 | Launcher | Installed; display/touch/navigation/sleep and return exercised; owner accepts the larger configurable-color UI |
-| FM1 Buddy | Matched v0.1.44 plus managed return/update guard installed; basic USB-pedal use reported |
+| FM1 Buddy | Matched v0.1.44 plus managed return/update guard installed; basic USB-FM1 use reported |
 | Native Stream Deck | v0.1.7 installed; work Mac pairing/grid display reported; second Mac and detailed scenarios incomplete |
-| Outrigger | Freenove port and owned 4 MiB store installed; basic pedal use and touch return reported |
-| CYD MIDI Controller | All ten modes retained; roomier launcher.2 installed/image-verified; updated UI acceptance and real MIDI pending |
+| Outrigger | Freenove port and owned 4 MiB store installed; basic FM1 use and touch return reported |
+| CYD MIDI Controller | All ten modes retained; roomier launcher.2 installed/image-verified; roomier UI owner-accepted; automatic USB return and real MIDI pending |
 
 [Setup and everyday use](SETUP.md) · [Build map](BUILD.md) ·
 [Porting a new application](PORTING.md) · [Qualification](TESTING.md) ·
@@ -29,7 +29,23 @@ need a new custom bootloader; it reuses the established Launcher/keyboot path.
 The Stream Deck client shows images and sends touch events through DeckBridge
 to the official Elgato software. It is not an independent macro engine or a
 desktop browser on the ESP32. Two saved computer targets are supported, one
-active at a time. Pedal applications use the shared USB port in host mode.
+active at a time. FM1 applications use the shared USB port in host mode.
+
+## How it fits together
+
+Launcher boots one application at a time; the microSD library holds additional
+images. Only the native deck needs the Mac bridge.
+
+```mermaid
+flowchart LR
+  SD[MicroSD firmware library] --> L[Launcher]
+  L --> F[FM1 Buddy]
+  L --> O[Outrigger]
+  L --> C[CYD MIDI Controller]
+  L --> N[Native Stream Deck]
+  N <-->|Local Wi-Fi| B[DeckBridge on active Mac]
+  B <--> E[Official Elgato software]
+```
 
 The physical platform works for its owner, with explicit qualification limits.
 A successful compile is not evidence of hardware behavior, and basic use does
