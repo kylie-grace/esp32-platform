@@ -23,7 +23,7 @@
         "state": "prepared_on_gitea_pending_push",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with changes, screenshots, build instructions and upstream attribution",
+        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
         "public_branch": "freenove"
       }
     },
@@ -37,17 +37,17 @@
       "qualified_code_sha": "c20b4b586e4427120849b0a374c2d2ea14c90fd1",
       "license_spdx": "GPL-3.0-only",
       "license_scope": "Root source only; dependencies and assets retain separate terms",
-      "status": "Installed launcher.2; owner reports basic pedal operation",
+      "status": "Installed launcher.2; owner reports basic FM1 operation",
       "publication": {
         "branch": "publication/freenove-platform",
         "intended_owner": "femmeXFMR",
         "intended_repository": "fm1buddy",
         "github_url": null,
-        "head": "16a880cab32ae9d6468d23b1d6d77552c86788be",
+        "head": "1381c1c99cdb196035e835adf0d21a01f6c71c17",
         "state": "prepared_on_gitea_pending_push",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with changes, screenshots, build instructions and upstream attribution",
+        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
         "public_branch": "freenove"
       }
     },
@@ -71,7 +71,7 @@
         "state": "prepared_on_gitea_pending_push",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with changes, screenshots, build instructions and upstream attribution",
+        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
         "public_branch": "mini-development"
       }
     },
@@ -95,7 +95,7 @@
         "state": "prepared_on_gitea_pending_push",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with changes, screenshots, build instructions and upstream attribution",
+        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
         "public_branch": "freenove"
       }
     },
@@ -119,7 +119,7 @@
         "state": "prepared_on_gitea_pending_push",
         "public_default_branch": "main",
         "require_verified_fork_parent": false,
-        "presentation": "Complete maintained Freenove edition with changes, screenshots, build instructions and upstream attribution",
+        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
         "public_branch": "main"
       }
     },
@@ -143,7 +143,7 @@
         "state": "prepared_on_gitea_pending_push",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with changes, screenshots, build instructions and upstream attribution",
+        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
         "public_branch": "freenove"
       }
     },
@@ -167,7 +167,7 @@
         "state": "prepared_on_gitea_pending_push",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with changes, screenshots, build instructions and upstream attribution",
+        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
         "public_branch": "freenove"
       }
     },
@@ -191,7 +191,7 @@
         "state": "prepared_on_gitea_pending_push",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with changes, screenshots, build instructions and upstream attribution",
+        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
         "public_branch": "freenove"
       }
     }
