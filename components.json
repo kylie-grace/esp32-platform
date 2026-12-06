@@ -1,7 +1,15 @@
 {
   "schema_version": 1,
   "recorded_date": "2026-12-06",
-  "publication_state": "Prepared source; GitHub publication pending",
+  "publication_state": "Public source repositories verified; consult their current branches",
+  "public_hub": {
+    "intended_repository": "esp32-platform",
+    "independent_repository": true,
+    "default_branch": "main",
+    "purpose": "Discoverable project showcase and documentation linking actual component forks",
+    "github_url": "https://github.com/kylie-grace/esp32-platform",
+    "github_repository_id": 1485390848
+  },
   "components": [
     {
       "id": "launcher",
@@ -18,13 +26,13 @@
         "branch": "publication/freenove-platform",
         "intended_owner": "kylie-grace",
         "intended_repository": "launcher",
-        "github_url": null,
-        "head": "3c081a2bc86e4982179972f47deac1fef89ee8a1",
-        "state": "prepared_on_gitea_pending_push",
+        "github_url": "https://github.com/kylie-grace/launcher",
+        "head": "1b43a1c78f6ca13d78411eeae9a8d3434883f54c",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
         "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
-        "public_branch": "freenove"
+        "public_branch": "freenove",
+        "github_repository_id": 1485391144
       }
     },
     {
@@ -42,13 +50,13 @@
         "branch": "publication/freenove-platform",
         "intended_owner": "kylie-grace",
         "intended_repository": "fm1buddy",
-        "github_url": null,
-        "head": "1381c1c99cdb196035e835adf0d21a01f6c71c17",
-        "state": "prepared_on_gitea_pending_push",
+        "github_url": "https://github.com/kylie-grace/fm1buddy",
+        "head": "5c0503d35019ea2e7d876f5cc4c6da1dd8767f3f",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
         "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
-        "public_branch": "freenove"
+        "public_branch": "freenove",
+        "github_repository_id": 1485390969
       }
     },
     {
@@ -66,13 +74,13 @@
         "branch": "publication/freenove-platform",
         "intended_owner": "kylie-grace",
         "intended_repository": "deckbridge",
-        "github_url": null,
-        "head": "0b0156cc54eeb3ea98cc1c93847ff3aab5bfc3d8",
-        "state": "prepared_on_gitea_pending_push",
+        "github_url": "https://github.com/kylie-grace/deckbridge",
+        "head": "7667a179e3dee656c45e32769065ecbfc0546c5d",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
         "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
-        "public_branch": "mini-development"
+        "public_branch": "mini-development",
+        "github_repository_id": 1485390638
       }
     },
     {
@@ -90,13 +98,13 @@
         "branch": "publication/macos-mini-0.24.2",
         "intended_owner": "kylie-grace",
         "intended_repository": "deckbridge",
-        "github_url": null,
-        "head": "a0591c46c77ea4b0bed91c0d120fbe234acebce9",
-        "state": "prepared_on_gitea_pending_push",
+        "github_url": "https://github.com/kylie-grace/deckbridge",
+        "head": "288fb395247aa011855dd92ca58706ad645b2e7b",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
         "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
-        "public_branch": "freenove"
+        "public_branch": "freenove",
+        "github_repository_id": 1485390638
       }
     },
     {
@@ -114,13 +122,13 @@
         "branch": "publication/freenove-platform",
         "intended_owner": "kylie-grace",
         "intended_repository": "streamdeck-client",
-        "github_url": null,
-        "head": "5c08decbc2f8059963a8aa7089e71b37fab82f87",
-        "state": "prepared_on_gitea_pending_push",
+        "github_url": "https://github.com/kylie-grace/streamdeck-client",
+        "head": "87809f2cccfd7039025cf7aeb62ea1f705f19443",
         "public_default_branch": "main",
         "require_verified_fork_parent": false,
         "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
-        "public_branch": "main"
+        "public_branch": "main",
+        "github_repository_id": 1485391414
       }
     },
     {
@@ -138,13 +146,13 @@
         "branch": "publication/freenove-platform",
         "intended_owner": "kylie-grace",
         "intended_repository": "arduino-websockets",
-        "github_url": null,
-        "head": "c4141115d59fd5d92e221ef52049c4cd73bcefd0",
-        "state": "prepared_on_gitea_pending_push",
+        "github_url": "https://github.com/kylie-grace/arduino-websockets",
+        "head": "474690487b1787542c6800016bb8e5742c38df81",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
         "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
-        "public_branch": "freenove"
+        "public_branch": "freenove",
+        "github_repository_id": 1485390392
       }
     },
     {
@@ -162,13 +170,13 @@
         "branch": "publication/freenove-platform",
         "intended_owner": "kylie-grace",
         "intended_repository": "outrigger",
-        "github_url": null,
-        "head": "0b5b328ec7a4bcf549d5f1a975460e6c6e1fd604",
-        "state": "prepared_on_gitea_pending_push",
+        "github_url": "https://github.com/kylie-grace/outrigger",
+        "head": "ba770bf1944509f01159e0eab5c523408e39b81c",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
         "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
-        "public_branch": "freenove"
+        "public_branch": "freenove",
+        "github_repository_id": 1485391286
       }
     },
     {
@@ -186,13 +194,13 @@
         "branch": "publication/freenove-platform",
         "intended_owner": "kylie-grace",
         "intended_repository": "cyd-midi-controller",
-        "github_url": null,
-        "head": "ff1a390dad77535c0ed202416735f20581820834",
-        "state": "prepared_on_gitea_pending_push",
+        "github_url": "https://github.com/kylie-grace/cyd-midi-controller",
+        "head": "a717e7eab072ecc421375c488e70a768956b9865",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
         "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
-        "public_branch": "freenove"
+        "public_branch": "freenove",
+        "github_repository_id": 1485390515
       }
     }
   ]

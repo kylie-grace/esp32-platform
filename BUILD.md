@@ -9,7 +9,7 @@ not additional successful builds.
 Read [components.json](components.json) first. `publication.public_branch` is the
 intended public branch; `development_branch` records an engineering ref that may
 not exist on GitHub. A null `github_url` means publication has not been verified.
-The destinations below are prepared names, not a claim they already exist:
+The repositories below are published; the catalog records their verified URLs:
 
 | Repository under kylie-grace | Public branch | Build system |
 | --- | --- | --- |
@@ -22,8 +22,8 @@ The destinations below are prepared names, not a claim they already exist:
 | deckbridge | freenove | Release-based Mac bridge source |
 | deckbridge | mini-development | Earlier bridge / Windows build recipe |
 
-Once the catalog verifies the matching GitHub URLs, clone the components you
-need as siblings. For example:
+Clone the components you need as siblings using the verified catalog URLs.
+For example:
 
 ```sh
 git clone --branch freenove https://github.com/kylie-grace/launcher.git launcher

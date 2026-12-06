@@ -4,17 +4,21 @@ A reusable FNK0104S 4-inch touchscreen platform using the existing open-source
 Launcher to select independent applications. It retains FM1 Buddy, adds a native
 Elgato-managed Stream Deck client and Outrigger, and an installed, image-verified CYD MIDI port.
 
-This handbook is prepared public source documentation. GitHub publication is
-pending repository creation/write access; this is not a downloadable firmware
-release. Each component keeps its upstream history and license.
+This handbook links the published source repositories under **kylie-grace**.
+Each component keeps its upstream history and license. Start with the build and
+setup guides; downloadable firmware releases remain a separate milestone.
 
 | Firmware | Current qualification |
 | --- | --- |
-| Launcher | Installed; display/touch/navigation/sleep and return exercised; owner accepts the larger configurable-color UI |
-| FM1 Buddy | Matched v0.1.44 plus managed return/update guard installed; basic USB-FM1 use reported |
-| Native Stream Deck | v0.1.7 installed; work Mac pairing/grid display reported; second Mac and detailed scenarios incomplete |
-| Outrigger | Freenove port and owned 4 MiB store installed; basic FM1 use and touch return reported |
-| CYD MIDI Controller | All ten modes retained; roomier launcher.2 installed/image-verified; roomier UI owner-accepted; automatic USB return and real MIDI pending |
+| [Launcher](https://github.com/kylie-grace/launcher) | Installed; display/touch/navigation/sleep and return exercised; owner accepts the larger configurable-color UI |
+| [FM1 Buddy](https://github.com/kylie-grace/fm1buddy) | Matched v0.1.44 plus managed return/update guard installed; basic USB-FM1 use reported |
+| [Native Stream Deck](https://github.com/kylie-grace/streamdeck-client) | v0.1.7 installed; work Mac pairing/grid display reported; second Mac and detailed scenarios incomplete |
+| [Outrigger](https://github.com/kylie-grace/outrigger) | Freenove port and owned 4 MiB store installed; basic FM1 use and touch return reported |
+| [CYD MIDI Controller](https://github.com/kylie-grace/cyd-midi-controller) | All ten modes retained; roomier launcher.2 installed/image-verified; roomier UI owner-accepted; automatic USB return and real MIDI pending |
+
+The Mac bridge is [DeckBridge](https://github.com/kylie-grace/deckbridge); the
+[WebSockets dependency](https://github.com/kylie-grace/arduino-websockets) remains
+separately licensed. Reused projects are actual forks of their credited upstreams.
 
 [Setup and everyday use](SETUP.md) · [Build map](BUILD.md) ·
 [Porting a new application](PORTING.md) · [Qualification](TESTING.md) ·

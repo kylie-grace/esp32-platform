@@ -21,8 +21,8 @@ upstream; verify a suitable current pin rather than submitting a duplicate.
 Gitea is the maintainer's primary engineering record; it is not an access
 requirement for contributors. The maintained public repositories retain their
 actual upstream fork relationships. Use `publication.github_url` and
-`publication.public_branch` from [components.json](components.json), once those
-URLs are verified. The complete integration is normally `freenove`; independent
+`publication.public_branch` from [components.json](components.json).
+The complete integration is normally `freenove`; independent
 native source uses `main`, and DeckBridge's earlier variant is `mini-development`.
 An engineering or private `publication/*` ref is not automatically public.
 
