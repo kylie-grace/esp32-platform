@@ -1,14 +1,18 @@
 {
   "schema_version": 1,
-  "recorded_date": "2026-12-06",
-  "publication_state": "Public source repositories verified; consult their current branches",
+  "recorded_date": "2026-12-10",
+  "publication_state": "Prepared source; GitHub publication pending",
   "public_hub": {
-    "intended_repository": "esp32-platform",
+    "intended_repository": "freenove-app-deck",
     "independent_repository": true,
     "default_branch": "main",
     "purpose": "Discoverable project showcase and documentation linking actual component forks",
-    "github_url": "https://github.com/kylie-grace/esp32-platform",
-    "github_repository_id": 1485390848
+    "github_url": null,
+    "github_repository_id": 1485390848,
+    "previous_repository": "esp32-platform",
+    "previous_github_url": "https://github.com/kylie-grace/esp32-platform",
+    "project_name": "Freenove AppDeck",
+    "rename_status": "Planned exact-ID rename; destination verified absent, public URL pending authenticated rename verification"
   },
   "components": [
     {
@@ -27,10 +31,10 @@
         "intended_owner": "kylie-grace",
         "intended_repository": "launcher",
         "github_url": "https://github.com/kylie-grace/launcher",
-        "head": "1b43a1c78f6ca13d78411eeae9a8d3434883f54c",
+        "head": "186a059e166e551cf93e872a5a0867ceb45118c6",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
+        "presentation": "AppDeck-branded source edition with reviewed media, Codex credits, preserved upstream README/history and component-specific build/support guides",
         "public_branch": "freenove",
         "github_repository_id": 1485391144
       }
@@ -51,10 +55,10 @@
         "intended_owner": "kylie-grace",
         "intended_repository": "fm1buddy",
         "github_url": "https://github.com/kylie-grace/fm1buddy",
-        "head": "5c0503d35019ea2e7d876f5cc4c6da1dd8767f3f",
+        "head": "d0d2d2b1783f7d5f6f5e9ac4118f2a3d18d45d62",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
+        "presentation": "AppDeck-branded source edition with reviewed media, Codex credits, preserved upstream README/history and component-specific build/support guides",
         "public_branch": "freenove",
         "github_repository_id": 1485390969
       }
@@ -75,10 +79,10 @@
         "intended_owner": "kylie-grace",
         "intended_repository": "deckbridge",
         "github_url": "https://github.com/kylie-grace/deckbridge",
-        "head": "7667a179e3dee656c45e32769065ecbfc0546c5d",
+        "head": "5b60a28c7590ec9c9a031c76a8b9b82d9463f2eb",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
+        "presentation": "AppDeck-branded source edition with reviewed media, Codex credits, preserved upstream README/history and component-specific build/support guides",
         "public_branch": "mini-development",
         "github_repository_id": 1485390638
       }
@@ -99,10 +103,10 @@
         "intended_owner": "kylie-grace",
         "intended_repository": "deckbridge",
         "github_url": "https://github.com/kylie-grace/deckbridge",
-        "head": "288fb395247aa011855dd92ca58706ad645b2e7b",
+        "head": "3511a5561a23bc7cc81a4fb6b12a9c19baac97b2",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
+        "presentation": "AppDeck-branded source edition with reviewed media, Codex credits, preserved upstream README/history and component-specific build/support guides",
         "public_branch": "freenove",
         "github_repository_id": 1485390638
       }
@@ -123,10 +127,10 @@
         "intended_owner": "kylie-grace",
         "intended_repository": "streamdeck-client",
         "github_url": "https://github.com/kylie-grace/streamdeck-client",
-        "head": "87809f2cccfd7039025cf7aeb62ea1f705f19443",
+        "head": "f64186c4ee50cebdf496a22a17b59dfd5735319a",
         "public_default_branch": "main",
         "require_verified_fork_parent": false,
-        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
+        "presentation": "AppDeck-branded source edition with reviewed media, Codex credits, preserved upstream README/history and component-specific build/support guides",
         "public_branch": "main",
         "github_repository_id": 1485391414
       }
@@ -147,10 +151,10 @@
         "intended_owner": "kylie-grace",
         "intended_repository": "arduino-websockets",
         "github_url": "https://github.com/kylie-grace/arduino-websockets",
-        "head": "474690487b1787542c6800016bb8e5742c38df81",
+        "head": "e435c24ef9b8d1864e4399b2be8f905907db7437",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
+        "presentation": "AppDeck-branded source edition with reviewed media, Codex credits, preserved upstream README/history and component-specific build/support guides",
         "public_branch": "freenove",
         "github_repository_id": 1485390392
       }
@@ -171,10 +175,10 @@
         "intended_owner": "kylie-grace",
         "intended_repository": "outrigger",
         "github_url": "https://github.com/kylie-grace/outrigger",
-        "head": "ba770bf1944509f01159e0eab5c523408e39b81c",
+        "head": "5d89ae7b7115f975c3abf881f15f400dbfd019ae",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
+        "presentation": "AppDeck-branded source edition with reviewed media, Codex credits, preserved upstream README/history and component-specific build/support guides",
         "public_branch": "freenove",
         "github_repository_id": 1485391286
       }
@@ -195,10 +199,10 @@
         "intended_owner": "kylie-grace",
         "intended_repository": "cyd-midi-controller",
         "github_url": "https://github.com/kylie-grace/cyd-midi-controller",
-        "head": "a717e7eab072ecc421375c488e70a768956b9865",
+        "head": "2c7a54083f81db199b6d01b792972afba1419cb2",
         "public_default_branch": "freenove",
         "require_verified_fork_parent": true,
-        "presentation": "Complete maintained Freenove edition with change summary, build/support guides and upstream attribution; authentic screenshots remain follow-up",
+        "presentation": "AppDeck-branded source edition with reviewed media, Codex credits, preserved upstream README/history and component-specific build/support guides",
         "public_branch": "freenove",
         "github_repository_id": 1485390515
       }

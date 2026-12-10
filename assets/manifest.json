@@ -1,0 +1,209 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "path": "assets/brand/appdeck-hero.svg",
+      "sha256": "8ea198195692e345be5eef82eab46a50cb5f8cd6eae52ef9ae1871ff24017a02",
+      "kind": "brand-illustration",
+      "license": "MIT",
+      "source": "Original vector artwork; scripts/Build-PresentationAssets.py",
+      "components": [],
+      "role": "hero",
+      "caption": "AppDeck brand illustration, not a screenshot.",
+      "width": 1320,
+      "height": 512
+    },
+    {
+      "path": "assets/brand/launcher.svg",
+      "sha256": "1050b6135194daecb5e0ed2bcda3861681b16c4d1f773ebe3cdcb46792d122d3",
+      "kind": "brand-illustration",
+      "license": "MIT",
+      "source": "Original vector artwork; scripts/Build-PresentationAssets.py",
+      "components": [
+        "launcher"
+      ],
+      "role": "banner",
+      "caption": "AppDeck component branding illustration, not a screenshot.",
+      "width": 1200,
+      "height": 232
+    },
+    {
+      "path": "assets/brand/fm1buddy.svg",
+      "sha256": "782f14b6604af0f137d92583103807c4ac6bd05cb091f52ab2c62d5696a5fbf9",
+      "kind": "brand-illustration",
+      "license": "MIT",
+      "source": "Original vector artwork; scripts/Build-PresentationAssets.py",
+      "components": [
+        "fm1buddy"
+      ],
+      "role": "banner",
+      "caption": "AppDeck component branding illustration, not a screenshot.",
+      "width": 1200,
+      "height": 232
+    },
+    {
+      "path": "assets/brand/streamdeck-client.svg",
+      "sha256": "d8eb7e071ab81991db0dc683c7cab68f00671c806a5ed5a5883e587cb48dd8ba",
+      "kind": "brand-illustration",
+      "license": "MIT",
+      "source": "Original vector artwork; scripts/Build-PresentationAssets.py",
+      "components": [
+        "streamdeck-client"
+      ],
+      "role": "banner",
+      "caption": "AppDeck component branding illustration, not a screenshot.",
+      "width": 1200,
+      "height": 232
+    },
+    {
+      "path": "assets/brand/outrigger.svg",
+      "sha256": "b637b6a244108cdb72b2f200e8995bbcf740bb91e913fbbfdc3df6d11e221b34",
+      "kind": "brand-illustration",
+      "license": "MIT",
+      "source": "Original vector artwork; scripts/Build-PresentationAssets.py",
+      "components": [
+        "outrigger"
+      ],
+      "role": "banner",
+      "caption": "AppDeck component branding illustration, not a screenshot.",
+      "width": 1200,
+      "height": 232
+    },
+    {
+      "path": "assets/brand/cyd-midi-controller.svg",
+      "sha256": "307da1e026e5657acf0b04efefbc3864b80f17eecdb2b919e20480bc448a6282",
+      "kind": "brand-illustration",
+      "license": "MIT",
+      "source": "Original vector artwork; scripts/Build-PresentationAssets.py",
+      "components": [
+        "cyd-midi-controller"
+      ],
+      "role": "banner",
+      "caption": "AppDeck component branding illustration, not a screenshot.",
+      "width": 1200,
+      "height": 232
+    },
+    {
+      "path": "assets/brand/deckbridge.svg",
+      "sha256": "d3f3faf81aef17fbf28eb1eb754e3423b67e2310c2d205cb3ce81480fbd67b01",
+      "kind": "brand-illustration",
+      "license": "MIT",
+      "source": "Original vector artwork; scripts/Build-PresentationAssets.py",
+      "components": [
+        "deckbridge-dev",
+        "deckbridge-macos"
+      ],
+      "role": "banner",
+      "caption": "AppDeck component branding illustration, not a screenshot.",
+      "width": 1200,
+      "height": 232
+    },
+    {
+      "path": "assets/brand/arduino-websockets.svg",
+      "sha256": "394ac87fc132c28ef4a6cdf93bb0d30373d8cda7b268fa4142456982a75b3bab",
+      "kind": "brand-illustration",
+      "license": "MIT",
+      "source": "Original vector artwork; scripts/Build-PresentationAssets.py",
+      "components": [
+        "arduino-websockets"
+      ],
+      "role": "banner",
+      "caption": "AppDeck component branding illustration, not a screenshot.",
+      "width": 1200,
+      "height": 232
+    },
+    {
+      "path": "assets/licenses/AppDeck-Artwork-LICENSE.txt",
+      "sha256": "dcaf5d3cc3fbd287c520031067e036c46947f27828c69881e836fd6f9aeedc56",
+      "kind": "license-text",
+      "license": "MIT",
+      "source": "Original AppDeck artwork; coordinating LICENSE",
+      "components": [
+        "launcher",
+        "fm1buddy",
+        "streamdeck-client",
+        "outrigger",
+        "cyd-midi-controller",
+        "deckbridge-dev",
+        "deckbridge-macos",
+        "arduino-websockets"
+      ],
+      "role": "license",
+      "caption": "MIT notice for original AppDeck vector artwork."
+    },
+    {
+      "path": "assets/screens/fm1-themes.png",
+      "sha256": "a5424b4a84dd3b82eeb612464a1290725260c5eb491e3c6e1e4dcb9f774306e8",
+      "kind": "software-capture",
+      "license": "GPL-3.0-only",
+      "source": "https://github.com/konsumer/fm1buddy/blob/7cd41d1cd21d3ea99de1a4e501dffdbd4015790b/docs/screens/themes.png",
+      "components": [
+        "fm1buddy"
+      ],
+      "role": "screenshot",
+      "caption": "Upstream FM1 Buddy software view; not a current Freenove device photograph.",
+      "width": 640,
+      "height": 480,
+      "repo_paths": {
+        "fm1buddy": "docs/screens/themes.png"
+      }
+    },
+    {
+      "path": "assets/screens/outrigger-play.png",
+      "sha256": "8a60ddf3b6e43d0147be9b045269e96ac8cdb148f93344e46ae4d2efa1984310",
+      "kind": "software-capture",
+      "license": "GPL-3.0-only",
+      "source": "https://github.com/chadthornton/outrigger/blob/94626c628b06f018980ba7b70dc7d10456825353/site/shots/M_play.png",
+      "components": [
+        "outrigger"
+      ],
+      "role": "screenshot",
+      "caption": "Upstream Outrigger software render at 240 \u00d7 280; the Freenove port uses a landscape screen.",
+      "width": 240,
+      "height": 280,
+      "repo_paths": {
+        "outrigger": "site/shots/M_play.png"
+      }
+    },
+    {
+      "path": "assets/licenses/FM1-Buddy-LICENSE.txt",
+      "sha256": "230184f60bae2feaf244f10a8bac053c8ff33a183bcc365b4d8b876d2b7f4809",
+      "kind": "license-text",
+      "license": "Original upstream notice",
+      "source": "fm1buddy-v0.1.44/LICENSE",
+      "components": [],
+      "role": "license",
+      "caption": "Unmodified upstream license/attribution text."
+    },
+    {
+      "path": "assets/licenses/FM1-Buddy-LICENSING.txt",
+      "sha256": "c5811f78a63ad031173eb55c49c0765a92e51410dc841f552da960f8001e1ab6",
+      "kind": "license-text",
+      "license": "Original upstream notice",
+      "source": "fm1buddy-v0.1.44/LICENSING.md",
+      "components": [],
+      "role": "license",
+      "caption": "Unmodified upstream license/attribution text."
+    },
+    {
+      "path": "assets/licenses/Outrigger-LICENSE.txt",
+      "sha256": "bfde1fd94c3b17b89fbbfa6321660c8284f631bf126db1e0a32c897944a842db",
+      "kind": "license-text",
+      "license": "Original upstream notice",
+      "source": "outrigger/LICENSE",
+      "components": [],
+      "role": "license",
+      "caption": "Unmodified upstream license/attribution text."
+    },
+    {
+      "path": "assets/licenses/Outrigger-NOTICE.txt",
+      "sha256": "61f04d5c3027ad433be8c547d93ced7ffaeed8c58c31d3a3a045f47b07f0dbef",
+      "kind": "license-text",
+      "license": "Original upstream notice",
+      "source": "outrigger/NOTICE",
+      "components": [],
+      "role": "license",
+      "caption": "Unmodified upstream license/attribution text."
+    }
+  ]
+}

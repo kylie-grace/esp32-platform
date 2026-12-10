@@ -13,6 +13,9 @@
 
 Independent repositories and firmware applications retain their own licenses.
 There is no umbrella grant that converts GPL/LGPL dependencies or assets into MIT.
+Original AppDeck vector branding is MIT. The separately credited upstream
+software views retain their own project terms, with license/notice texts included
+in [the image credits](assets/README.md) and paths/hashes in the asset manifest.
 License inspection concerns the actual selected dependency and compiled content,
 not merely a repository badge. Source forks and firmware/package releases have
 different content and distribution requirements.

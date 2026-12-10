@@ -1,0 +1,2 @@
+assets/** -text whitespace=cr-at-eol
+assets/licenses/** whitespace=cr-at-eol,-blank-at-eof
