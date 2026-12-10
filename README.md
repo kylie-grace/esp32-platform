@@ -105,7 +105,7 @@ installed revisions. Fresh external-machine reproduction remains incomplete.
 ## Built together
 
 Directed and hardware-tested by **[kylie-grace](https://github.com/kylie-grace)**,
-with **Codex** assisting the engineering, tests and documentation.
+with **[Codex](https://github.com/codex)** assisting the engineering, tests and documentation.
 [Credits and authorship](CREDITS.md) explain the historical `katrax-bot` identity.
 
 AppDeck builds on work by **bmorcelli, konsumer, lukasMega, Chad Thornton,
